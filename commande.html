@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vérifiez votre panier et renseignez vos informations de livraison et de paiement Probeats.">
+  <meta name="theme-color" content="#292a2d"><title>Votre commande | Probeats</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/script.js" defer></script>
+</head>
+<body data-page="order">
+  <div class="announcement">Livraison offerte dès 100 € d’achat <span aria-hidden="true">·</span> 30 jours pour changer d’avis</div>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Probeats, accueil"><img src="assets/images/logo.png" alt="Probeats"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Ouvrir le menu</span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="produit.html">Nos produits</a><a href="apropos.html">La marque</a><a href="assistance.html">Assistance</a></nav>
+    <div class="header-actions"><button class="account-trigger" type="button" data-account-open>Mon compte</button><a class="cart-link" href="commande.html" aria-label="Voir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 9H7M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg><span>Panier</span><span class="cart-count" data-cart-count>0</span></a></div>
+  </div></header>
+  <main class="order-main">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Commande</span></div>
+    <div class="order-heading"><div><p class="eyebrow">Encore un instant</p><h1>Votre commande<span class="title-period">.</span></h1></div><a class="text-link" href="produit.html">← Continuer mes achats</a></div>
+    <div class="order-layout">
+      <div class="checkout-column">
+        <section class="checkout-panel"><div class="panel-heading"><span class="step-number">01</span><div><h2>Votre sélection</h2><p>Le son que vous avez choisi.</p></div></div>
+          <div class="cart-items" data-cart-items><p class="cart-empty">Votre panier est encore silencieux. <a href="produit.html">Trouvons votre son.</a></p></div>
+        </section>
+        <form class="checkout-form" data-checkout-form>
+          <section class="checkout-panel"><div class="panel-heading"><span class="step-number">02</span><div><h2>Où vous retrouver ?</h2><p>Vos informations de livraison.</p></div></div>
+            <div class="form-grid"><div class="field"><label for="first-name">Prénom</label><input id="first-name" name="firstName" autocomplete="given-name" required></div><div class="field"><label for="last-name">Nom</label><input id="last-name" name="lastName" autocomplete="family-name" required></div><div class="field field-full"><label for="checkout-email">Adresse e-mail</label><input id="checkout-email" name="email" type="email" autocomplete="email" required></div><div class="field field-full"><label for="address">Adresse</label><input id="address" name="address" autocomplete="street-address" required></div><div class="field"><label for="postal-code">Code postal</label><input id="postal-code" name="postalCode" autocomplete="postal-code" inputmode="numeric" required></div><div class="field"><label for="city">Ville</label><input id="city" name="city" autocomplete="address-level2" required></div></div>
+          </section>
+          <section class="checkout-panel"><div class="panel-heading"><span class="step-number">03</span><div><h2>Comment régler ?</h2><p>Choisissez votre mode de paiement.</p></div></div>
+            <div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="card" checked><span class="payment-radio"></span><span><strong>Carte bancaire</strong><small>Visa, Mastercard, American Express</small></span><span class="payment-mark">▰</span></label><label class="payment-option"><input type="radio" name="payment" value="paypal"><span class="payment-radio"></span><span><strong>PayPal</strong><small>Paiement rapide et sécurisé</small></span><span class="payment-mark">P</span></label></div>
+            <p class="demo-notice">Maquette de démonstration : aucun paiement réel ne sera effectué.</p>
+          </section>
+          <p class="checkout-status form-status" data-checkout-status aria-live="polite"></p>
+          <button class="button button-dark button-full checkout-submit" type="submit" data-checkout-submit disabled>Confirmer ma commande <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+      <aside class="order-summary"><p class="eyebrow">Récapitulatif</p><h2>On y est presque.</h2><div class="summary-lines"><div><span>Sous-total</span><strong data-subtotal>0 €</strong></div><div><span>Livraison</span><strong data-shipping>—</strong></div></div><div class="summary-total"><span>Total TTC</span><strong data-total>0 €</strong></div><p class="summary-tax">TVA incluse. Frais de livraison calculés à l’étape de commande.</p><div class="summary-perks"><p><span>✓</span> Paiement sécurisé</p><p><span>✓</span> Retour sous 30 jours</p><p><span>✓</span> Assistance à votre écoute</p></div><a class="summary-help" href="assistance.html">Besoin d’aide ? Contactez-nous ↗</a></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="footer-main">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/images/logo.png" alt="Probeats"></a><p>Le son qui vous ressemble.<br>La technologie qui vous accompagne.</p></div>
+    <div class="footer-column"><h2>Découvrir</h2><a href="produit.html">Nos produits</a><a href="apropos.html">Notre histoire</a><a href="assistance.html">Aide & FAQ</a></div>
+    <div class="footer-column"><h2>À votre service</h2><a href="assistance.html#contact">Nous contacter</a><a href="commande.html">Suivre ma commande</a><button type="button" data-account-open>Mon compte</button></div>
+    <div class="footer-column footer-social"><h2>Restons connectés</h2><p>Du bon son, de bonnes nouvelles.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">fb</a><a href="https://www.youtube.com/" aria-label="YouTube">yt</a></div></div>
+  </div><div class="footer-bottom"><span>© 2026 Probeats. Tous droits réservés.</span><span>Écoutez mieux. Vivez plus fort.</span><a href="assistance.html">Confidentialité & contact</a></div></footer>
+  <dialog class="account-dialog" data-account-dialog aria-labelledby="account-title"><button class="dialog-close" type="button" data-account-close aria-label="Fermer">×</button><p class="eyebrow">Bienvenue chez Probeats</p><h2 id="account-title" data-account-title>Ravi de vous revoir.</h2><p class="dialog-intro" data-account-intro>Connectez-vous pour retrouver vos commandes.</p><form data-account-form><label for="account-email">Adresse e-mail</label><input id="account-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required><label for="account-password">Mot de passe</label><input id="account-password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="6 caractères minimum" required><button class="button button-dark button-full" type="submit" data-account-submit>Se connecter <span aria-hidden="true">→</span></button><p class="form-status" data-account-status aria-live="polite"></p></form><button class="dialog-switch" type="button" data-account-toggle>Pas encore de compte ? <strong>Créer un compte</strong></button></dialog>
+</body>
+</html>

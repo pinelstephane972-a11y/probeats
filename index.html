@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Probeats : un son haute fidélité pensé pour vous accompagner partout.">
+  <meta name="theme-color" content="#292a2d">
+  <title>Probeats — Le son qui vous ressemble</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <div class="announcement">Livraison offerte dès 100 € d’achat <span aria-hidden="true">·</span> 30 jours pour changer d’avis</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Probeats, accueil"><img src="assets/images/logo.png" alt="Probeats"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span><span class="sr-only">Ouvrir le menu</span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="produit.html">Nos produits</a>
+        <a href="apropos.html">La marque</a>
+        <a href="assistance.html">Assistance</a>
+      </nav>
+      <div class="header-actions">
+        <button class="account-trigger" type="button" data-account-open>Mon compte</button>
+        <a class="cart-link" href="commande.html" aria-label="Voir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 9H7M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+          <span>Panier</span><span class="cart-count" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Le son, sans compromis</p>
+        <h1>Entendez le monde<br><span>à votre façon.</span></h1>
+        <p class="hero-description">Un son haute fidélité, un confort qui vous suit. Découvrez le casque qui transforme chaque écoute en moment à part.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="produit.html">Découvrir le casque <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#collection">Explorer la collection <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="hero-note-stars" aria-label="5 étoiles">★★★★★</span><span>Le son que vous méritez, tous les jours.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit hero-orbit-one"></div><div class="hero-orbit hero-orbit-two"></div>
+        <span class="hero-product-label">PRO ONE <span>ÉDITION SIGNATURE</span></span>
+        <img src="assets/images/casque.png" alt="Casque audio Probeats Pro One blanc" fetchpriority="high">
+        <div class="hero-floating-card"><span class="floating-icon">♫</span><span><strong>Le silence, à la demande</strong><small>Réduction de bruit active</small></span></div>
+        <span class="hero-index">01 <span>/ 03</span></span>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Les engagements Probeats">
+      <div><span class="trust-icon">◉</span><span>Un son haute définition</span></div>
+      <div><span class="trust-icon">↗</span><span>Livraison offerte dès 100 €</span></div>
+      <div><span class="trust-icon">♡</span><span>30 jours pour l’adopter</span></div>
+      <div><span class="trust-icon">⌁</span><span>Assistance à votre écoute</span></div>
+    </section>
+
+    <section class="section collection-section" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">La collection Probeats</p><h2>Trois façons de vibrer.</h2></div>
+        <a class="text-link" href="produit.html">Voir toute la collection <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card product-card-featured">
+          <a class="product-image product-image-headphones" href="produit.html" aria-label="Découvrir le casque Pro One">
+            <span class="product-tag">Bestseller</span><img src="assets/images/casque.png" alt="Casque audio Pro One">
+          </a>
+          <div class="product-card-info"><div><p class="product-category">Casque sans fil</p><h3>Pro One</h3></div><strong>249 €</strong></div>
+          <div class="product-card-bottom"><p>Un son immersif. Votre espace à vous.</p><button class="icon-button" type="button" data-add-to-cart="casque" aria-label="Ajouter le casque Pro One au panier">+</button></div>
+        </article>
+        <article class="product-card">
+          <a class="product-image product-image-portable" href="produit.html?produit=portable" aria-label="Découvrir l’enceinte nomade">
+            <span class="product-tag product-tag-light">Nomade</span><img src="assets/images/enceinte_portable.png" alt="Enceinte Bluetooth nomade">
+          </a>
+          <div class="product-card-info"><div><p class="product-category">Enceinte Bluetooth</p><h3>Move Mini</h3></div><strong>129 €</strong></div>
+          <div class="product-card-bottom"><p>Petite taille. Grand caractère.</p><button class="icon-button" type="button" data-add-to-cart="portable" aria-label="Ajouter l’enceinte Move Mini au panier">+</button></div>
+        </article>
+        <article class="product-card">
+          <a class="product-image product-image-studio" href="produit.html?produit=studio" aria-label="Découvrir l’enceinte studio">
+            <span class="product-tag product-tag-light">Studio</span><img src="assets/images/enceinte_salon.png" alt="Enceinte studio en bois">
+          </a>
+          <div class="product-card-info"><div><p class="product-category">Enceinte studio</p><h3>Studio One</h3></div><strong>349 €</strong></div>
+          <div class="product-card-bottom"><p>La précision, jusque chez vous.</p><button class="icon-button" type="button" data-add-to-cart="studio" aria-label="Ajouter l’enceinte Studio One au panier">+</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="listening-banner">
+      <img src="assets/images/img-1.png" alt="Une écoute immersive au casque" loading="lazy">
+      <div class="listening-overlay"></div>
+      <div class="listening-copy"><p class="eyebrow eyebrow-light">Votre bulle. Votre rythme.</p><h2>Appuyez sur play.<br>Le reste peut attendre.</h2><a class="button button-light" href="produit.html">Rencontrer Pro One <span aria-hidden="true">↗</span></a></div>
+      <span class="banner-caption">PROBEATS — SOUND FOR EVERY DAY</span>
+    </section>
+
+    <section class="section reviews-section" aria-labelledby="reviews-title">
+      <div class="section-heading reviews-heading">
+        <div><p class="eyebrow">Ils l’écoutent déjà</p><h2 id="reviews-title">Leurs mots. Votre prochaine écoute.</h2></div>
+        <div class="review-controls"><button class="round-control" type="button" data-review-prev aria-label="Avis précédent">←</button><button class="round-control" type="button" data-review-next aria-label="Avis suivant">→</button></div>
+      </div>
+      <div class="review-card" data-review-card aria-live="polite">
+        <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+        <blockquote data-review-quote>« J’ai l’impression de redécouvrir mes morceaux préférés. Et je peux le porter toute la journée. »</blockquote>
+        <div class="review-author"><span class="review-avatar">C</span><span><strong data-review-name>Camille R.</strong><small data-review-detail>Utilisatrice du Pro One · Paris</small></span></div>
+      </div>
+      <div class="review-progress"><span data-review-progress></span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/images/logo.png" alt="Probeats"></a><p>Le son qui vous ressemble.<br>La technologie qui vous accompagne.</p></div>
+      <div class="footer-column"><h2>Découvrir</h2><a href="produit.html">Nos produits</a><a href="apropos.html">Notre histoire</a><a href="assistance.html">Aide & FAQ</a></div>
+      <div class="footer-column"><h2>À votre service</h2><a href="assistance.html#contact">Nous contacter</a><a href="commande.html">Suivre ma commande</a><button type="button" data-account-open>Mon compte</button></div>
+      <div class="footer-column footer-social"><h2>Restons connectés</h2><p>Du bon son, de bonnes nouvelles.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">fb</a><a href="https://www.youtube.com/" aria-label="YouTube">yt</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Probeats. Tous droits réservés.</span><span>Écoutez mieux. Vivez plus fort.</span><a href="assistance.html">Confidentialité & contact</a></div>
+  </footer>
+
+  <dialog class="account-dialog" data-account-dialog aria-labelledby="account-title">
+    <button class="dialog-close" type="button" data-account-close aria-label="Fermer">×</button>
+    <p class="eyebrow">Bienvenue chez Probeats</p><h2 id="account-title" data-account-title>Ravi de vous revoir.</h2>
+    <p class="dialog-intro" data-account-intro>Connectez-vous pour retrouver vos commandes.</p>
+    <form data-account-form>
+      <label for="account-email">Adresse e-mail</label><input id="account-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+      <label for="account-password">Mot de passe</label><input id="account-password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="6 caractères minimum" required>
+      <button class="button button-dark button-full" type="submit" data-account-submit>Se connecter <span aria-hidden="true">→</span></button>
+      <p class="form-status" data-account-status aria-live="polite"></p>
+    </form>
+    <button class="dialog-switch" type="button" data-account-toggle>Pas encore de compte ? <strong>Créer un compte</strong></button>
+  </dialog>
+</body>
+</html>
