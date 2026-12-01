@@ -1,3 +1,4 @@
+/* Variables globales : couleurs, typographie et largeur du contenu */
 :root {
   color-scheme: light;
   --ink: #292a2d;
@@ -14,6 +15,7 @@
   --side-gutter: clamp(20px, 5.5vw, 88px);
 }
 
+/* Styles de base et accessibilite */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; font-size: 100%; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--font); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
@@ -26,6 +28,7 @@ img { display: block; max-width: 100%; }
 ::selection { color: var(--paper); background: var(--teal); }
 :focus-visible { outline: 3px solid var(--teal-mid); outline-offset: 4px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+/* Bandeau d'annonce et navigation principale */
 .announcement { min-height: 34px; display: flex; align-items: center; justify-content: center; gap: 9px; padding: 5px 16px; background: var(--ink); color: #f9f9f9; font-size: .73rem; letter-spacing: .045em; text-align: center; }
 .announcement span { color: var(--teal-light); }
 .site-header { position: sticky; z-index: 20; top: 0; background: rgba(255,255,255,.96); border-bottom: 1px solid rgba(41,42,45,.07); backdrop-filter: blur(16px); }
@@ -45,6 +48,7 @@ img { display: block; max-width: 100%; }
 .cart-count { display: grid; width: 21px; height: 21px; place-items: center; border-radius: 50%; background: var(--teal); color: white; font-size: .68rem; }
 .menu-toggle { display: none; }
 
+/* Page d'accueil : presentation, collection et avis clients */
 .hero { position: relative; display: grid; min-height: min(700px, calc(100svh - 116px)); grid-template-columns: 1fr 1fr; overflow: hidden; padding: 70px max(var(--side-gutter), calc((100vw - var(--page-width)) / 2)); background: #eaf6f4; }
 .hero-copy { z-index: 1; align-self: center; max-width: 570px; padding: 15px 0 35px; }
 .eyebrow { margin: 0 0 18px; color: var(--teal); font-size: .72rem; font-weight: 700; letter-spacing: .17em; line-height: 1.3; text-transform: uppercase; }
@@ -131,6 +135,7 @@ img { display: block; max-width: 100%; }
 .review-progress { width: min(220px, 60%); height: 2px; margin: 18px auto 0; background: #e9edeb; }
 .review-progress span { display: block; width: 33.333%; height: 100%; background: var(--teal); transition: transform .3s ease; }
 
+/* Pied de page */
 .site-footer { padding: 62px var(--side-gutter) 0; background: var(--ink); color: #fff; }
 .footer-main { display: grid; width: min(100%, var(--page-width)); grid-template-columns: 1.35fr .8fr .9fr 1.1fr; gap: 35px; margin: 0 auto; padding-bottom: 54px; }
 .brand-footer img { width: 165px; filter: invert(1); }
@@ -146,6 +151,7 @@ img { display: block; max-width: 100%; }
 .footer-bottom { display: flex; width: min(100%, var(--page-width)); min-height: 57px; align-items: center; justify-content: space-between; gap: 14px; margin: 0 auto; border-top: 1px solid #44484a; color: #939b99; font-size: .69rem; }
 .footer-bottom a:hover { color: var(--teal-light); }
 
+/* Page produit : details, caracteristiques et appel a l'action */
 .breadcrumb { display: flex; align-items: center; gap: 11px; width: min(100% - var(--side-gutter) * 2, var(--page-width)); margin: 0 auto; padding: 27px 0; color: #8a918f; font-size: .76rem; }
 .breadcrumb a:hover { color: var(--teal); }
 .breadcrumb span:last-child { color: var(--ink); }
@@ -196,6 +202,7 @@ img { display: block; max-width: 100%; }
 .product-cta .eyebrow { margin-bottom: 9px; }
 .product-cta h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.06; }
 
+/* Page commande et panier */
 .order-main { min-height: 75vh; padding-bottom: 95px; }
 .order-heading { display: flex; width: min(100% - var(--side-gutter) * 2, var(--page-width)); align-items: end; justify-content: space-between; gap: 24px; margin: 0 auto 38px; }
 .order-heading .eyebrow { margin-bottom: 8px; }
@@ -262,6 +269,7 @@ img { display: block; max-width: 100%; }
 .summary-perks span { margin-right: 8px; color: var(--teal); font-weight: 700; }
 .summary-help { display: block; margin-top: 18px; color: var(--teal); font-size: .78rem; font-weight: 600; }
 
+/* Page marque : histoire et valeurs de Probeats */
 .story-hero { position: relative; display: grid; min-height: 540px; grid-template-columns: 1fr .85fr; align-items: center; overflow: hidden; padding: 70px max(var(--side-gutter), calc((100vw - var(--page-width)) / 2)); background: var(--ink); color: white; }
 .story-hero-copy { position: relative; z-index: 2; max-width: 610px; }
 .story-hero h1 { font-size: clamp(3.7rem, 7vw, 6.8rem); }
@@ -295,6 +303,7 @@ img { display: block; max-width: 100%; }
 .closing-cta .eyebrow { margin-bottom: 11px; }
 .closing-cta h2 { margin: 0 0 25px; font-size: clamp(2.1rem, 4.5vw, 4rem); font-weight: 600; letter-spacing: -.05em; }
 
+/* Page assistance : services, FAQ et formulaire de contact */
 .support-hero { position: relative; min-height: 405px; overflow: hidden; padding: 72px max(var(--side-gutter), calc((100vw - var(--page-width)) / 2)); background: #eaf6f4; }
 .support-hero > *:not(.support-orbit) { position: relative; z-index: 1; }
 .support-hero h1 { font-size: clamp(3.4rem, 6vw, 5.4rem); }
@@ -329,6 +338,7 @@ img { display: block; max-width: 100%; }
 .contact-form .button { margin-top: 19px; }
 .form-status { min-height: 1.3em; margin: 10px 0 0; color: var(--teal); font-size: .8rem; }
 
+/* Fenetre de compte et notifications */
 .account-dialog { position: fixed; width: min(100% - 32px, 430px); max-width: none; max-height: min(90vh, 700px); padding: 36px; border: 0; background: #fff; box-shadow: 0 25px 90px rgba(0,0,0,.2); }
 .account-dialog::backdrop { background: rgba(19,25,24,.58); backdrop-filter: blur(3px); }
 .dialog-close { position: absolute; top: 12px; right: 16px; width: 34px; height: 34px; border: 0; background: none; cursor: pointer; font-size: 1.6rem; font-weight: 300; }
@@ -345,6 +355,7 @@ img { display: block; max-width: 100%; }
 .toast::before { color: var(--teal-light); content: "✓"; font-weight: 700; }
 @keyframes toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
+/* Adaptation aux ecrans intermediaires */
 @media (max-width: 900px) {
   :root { --side-gutter: clamp(22px, 4.5vw, 42px); }
   .header-inner { min-height: 74px; gap: 15px; }
@@ -365,6 +376,7 @@ img { display: block; max-width: 100%; }
   .story-intro-copy { grid-template-columns: 1fr; gap: 20px; }
   .contact-section { gap: 55px; }
 }
+/* Adaptation aux telephones */
 @media (max-width: 680px) {
   :root { --side-gutter: 22px; }
   .announcement { min-height: 31px; font-size: .64rem; }
@@ -506,6 +518,7 @@ img { display: block; max-width: 100%; }
   .contact-aside { margin-top: 19px; }
   .account-dialog { padding: 31px 23px; }
 }
+/* Respecter les preferences de mouvement reduit */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
